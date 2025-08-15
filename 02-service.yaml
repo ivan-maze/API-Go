@@ -1,0 +1,13 @@
+# 02-service.yaml
+apiVersion: v1
+kind: Service
+metadata:
+  name: go-hello-service
+spec:
+  selector:
+    app: go-hello
+  type: LoadBalancer
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 8080

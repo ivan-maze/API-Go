@@ -1,2 +1,2 @@
 # API-Go
-Go API using Docker and Kubernetes
+Go API using Docker and Kubernetes (minikube)
